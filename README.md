@@ -1,4 +1,13 @@
-# Messaging study — RabbitMQ + Spring Boot
+# Event-Driven Microservices — RabbitMQ + Spring Boot
+
+## Features
+
+- [x] Orders service publishing events to a direct exchange
+- [x] Notifications service consuming events with JSON conversion
+- [x] Fan-out to multiple queues (notifications and marketing)
+- [ ] Retry with exponential backoff and dead letter queue
+- [ ] Idempotent consumers
+- [ ] Kafka implementation
 
 ## RabbitMQ
 
